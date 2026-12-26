@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.angular/
+*.sqlite
+.DS_Store
+
+*.folio
+*.db
